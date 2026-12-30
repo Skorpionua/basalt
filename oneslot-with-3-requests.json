@@ -1,0 +1,194 @@
+[
+{
+"turn": 0,
+"talk": 0,
+"s": 4.067,
+"prompt": 35737,
+"out": 83,
+"sha": "faa88c3068"
+},
+{
+"turn": 0,
+"talk": 1,
+"s": 2.658,
+"prompt": 36031,
+"out": 83,
+"sha": "3bb7095a7d"
+},
+{
+"turn": 0,
+"talk": 2,
+"s": 2.458,
+"prompt": 36091,
+"out": 79,
+"sha": "5ac71aa188"
+},
+{
+"turn": 0,
+"talk": 3,
+"s": 2.458,
+"prompt": 36049,
+"out": 81,
+"sha": "6b1d9adae9"
+},
+{
+"turn": 1,
+"talk": 0,
+"s": 0.487,
+"prompt": 36057,
+"out": 4,
+"sha": "73c29887e1"
+},
+{
+"turn": 1,
+"talk": 1,
+"s": 0.329,
+"prompt": 36354,
+"out": 4,
+"sha": "1473cea7ac"
+},
+{
+"turn": 1,
+"talk": 2,
+"s": 0.315,
+"prompt": 36394,
+"out": 4,
+"sha": "c42575be92"
+},
+{
+"turn": 1,
+"talk": 3,
+"s": 0.314,
+"prompt": 36359,
+"out": 5,
+"sha": "2fcbdc66cd"
+},
+{
+"turn": 2,
+"talk": 0,
+"s": 0.323,
+"prompt": 36292,
+"out": 4,
+"sha": "334bd96630"
+},
+{
+"turn": 2,
+"talk": 1,
+"s": 0.296,
+"prompt": 36583,
+"out": 4,
+"sha": "1905c87348"
+},
+{
+"turn": 2,
+"talk": 2,
+"s": 0.289,
+"prompt": 36635,
+"out": 4,
+"sha": "c67002393b"
+},
+{
+"turn": 2,
+"talk": 3,
+"s": 0.302,
+"prompt": 36599,
+"out": 4,
+"sha": "1473cea7ac"
+},
+{
+"turn": 3,
+"talk": 0,
+"s": 0.303,
+"prompt": 36546,
+"out": 4,
+"sha": "5a75ce42fe"
+},
+{
+"turn": 3,
+"talk": 1,
+"s": 0.289,
+"prompt": 36816,
+"out": 4,
+"sha": "1865396eae"
+},
+{
+"turn": 3,
+"talk": 2,
+"s": 0.3,
+"prompt": 36876,
+"out": 5,
+"sha": "2fcbdc66cd"
+},
+{
+"turn": 3,
+"talk": 3,
+"s": 0.287,
+"prompt": 36828,
+"out": 4,
+"sha": "cd85762199"
+},
+{
+"turn": 4,
+"talk": 0,
+"s": 0.285,
+"prompt": 36782,
+"out": 4,
+"sha": "8a206ff686"
+},
+{
+"turn": 4,
+"talk": 1,
+"s": 0.291,
+"prompt": 37048,
+"out": 4,
+"sha": "cd85762199"
+},
+{
+"turn": 4,
+"talk": 2,
+"s": 0.294,
+"prompt": 37119,
+"out": 4,
+"sha": "f52cdb7e56"
+},
+{
+"turn": 4,
+"talk": 3,
+"s": 0.281,
+"prompt": 37071,
+"out": 4,
+"sha": "1865396eae"
+},
+{
+"turn": 5,
+"talk": 0,
+"s": 0.286,
+"prompt": 37015,
+"out": 4,
+"sha": "5fb1186a12"
+},
+{
+"turn": 5,
+"talk": 1,
+"s": 0.281,
+"prompt": 37285,
+"out": 4,
+"sha": "c42575be92"
+},
+{
+"turn": 5,
+"talk": 2,
+"s": 0.295,
+"prompt": 37344,
+"out": 4,
+"sha": "b60df7f67d"
+},
+{
+"turn": 5,
+"talk": 3,
+"s": 0.283,
+"prompt": 37288,
+"out": 4,
+"sha": "a9634ee268"
+}
+]

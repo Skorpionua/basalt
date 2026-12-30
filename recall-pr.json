@@ -1,0 +1,338 @@
+[
+{
+"turn": 1,
+"talk": 0,
+"back": 1,
+"want": "XKN914 UKF991",
+"got": "XKN914 UKF991"
+},
+{
+"turn": 1,
+"talk": 1,
+"back": 1,
+"want": "AWL749 AEG210",
+"got": "AWL749 AEG210"
+},
+{
+"turn": 1,
+"talk": 2,
+"back": 1,
+"want": "XEP512 BDB147",
+"got": "XEP512 BDB147"
+},
+{
+"turn": 1,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 2,
+"talk": 0,
+"back": 1,
+"want": "XKN914 UKF991",
+"got": "XKN914 UKF991"
+},
+{
+"turn": 2,
+"talk": 1,
+"back": 1,
+"want": "AWL749 AEG210",
+"got": "AWL749 AEG210"
+},
+{
+"turn": 2,
+"talk": 2,
+"back": 2,
+"want": "XEP512 WNE166",
+"got": "XEP512 WNE166"
+},
+{
+"turn": 2,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 3,
+"talk": 0,
+"back": 3,
+"want": "XKN914 XTZ988",
+"got": "XKN914 XTZ988"
+},
+{
+"turn": 3,
+"talk": 1,
+"back": 1,
+"want": "AWL749 AEG210",
+"got": "AWL749 AEG210"
+},
+{
+"turn": 3,
+"talk": 2,
+"back": 2,
+"want": "XEP512 WNE166",
+"got": "XEP512 WNE166"
+},
+{
+"turn": 3,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 4,
+"talk": 0,
+"back": 1,
+"want": "XKN914 UKF991",
+"got": "XKN914 UKF991"
+},
+{
+"turn": 4,
+"talk": 1,
+"back": 2,
+"want": "AWL749 MER667",
+"got": "AWL749 MER667"
+},
+{
+"turn": 4,
+"talk": 2,
+"back": 1,
+"want": "XEP512 BDB147",
+"got": "XEP512 BDB147"
+},
+{
+"turn": 4,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 5,
+"talk": 0,
+"back": 1,
+"want": "XKN914 UKF991",
+"got": "XKN914 UKF991"
+},
+{
+"turn": 5,
+"talk": 1,
+"back": 2,
+"want": "AWL749 MER667",
+"got": "AWL749 MER667"
+},
+{
+"turn": 5,
+"talk": 2,
+"back": 5,
+"want": "XEP512 XAB647",
+"got": "XEP512 XAB647"
+},
+{
+"turn": 5,
+"talk": 3,
+"back": 3,
+"want": "CDY590 STE459",
+"got": "CDY590 STE459"
+},
+{
+"turn": 6,
+"talk": 0,
+"back": 5,
+"want": "XKN914 VLV855",
+"got": "XKN914 VLV855"
+},
+{
+"turn": 6,
+"talk": 1,
+"back": 5,
+"want": "AWL749 GRH742",
+"got": "AWL749 GRH742"
+},
+{
+"turn": 6,
+"talk": 2,
+"back": 1,
+"want": "XEP512 BDB147",
+"got": "XEP512 BDB147"
+},
+{
+"turn": 6,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 7,
+"talk": 0,
+"back": 7,
+"want": "XKN914 EXF977",
+"got": "XKN914 EXF977"
+},
+{
+"turn": 7,
+"talk": 1,
+"back": 7,
+"want": "AWL749 AFE838",
+"got": "AWL749 AFE838"
+},
+{
+"turn": 7,
+"talk": 2,
+"back": 7,
+"want": "XEP512 ERR898",
+"got": "XEP512 ERR898"
+},
+{
+"turn": 7,
+"talk": 3,
+"back": 6,
+"want": "CDY590 CAC793",
+"got": "CDY590 CAC793"
+},
+{
+"turn": 8,
+"talk": 0,
+"back": 4,
+"want": "XKN914 XPM324",
+"got": "XKN914 XPM324"
+},
+{
+"turn": 8,
+"talk": 1,
+"back": 5,
+"want": "AWL749 GRH742",
+"got": "AWL749 GRH742"
+},
+{
+"turn": 8,
+"talk": 2,
+"back": 5,
+"want": "XEP512 XAB647",
+"got": "XEP512 XAB647"
+},
+{
+"turn": 8,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 9,
+"talk": 0,
+"back": 2,
+"want": "XKN914 DWN128",
+"got": "XKN914 DWN128"
+},
+{
+"turn": 9,
+"talk": 1,
+"back": 7,
+"want": "AWL749 AFE838",
+"got": "AWL749 AFE838"
+},
+{
+"turn": 9,
+"talk": 2,
+"back": 3,
+"want": "XEP512 SET740",
+"got": "XEP512 SET740"
+},
+{
+"turn": 9,
+"talk": 3,
+"back": 1,
+"want": "CDY590 CZM581",
+"got": "CDY590 CZM581"
+},
+{
+"turn": 10,
+"talk": 0,
+"back": 3,
+"want": "XKN914 XTZ988",
+"got": "XKN914 XTZ988"
+},
+{
+"turn": 10,
+"talk": 1,
+"back": 5,
+"want": "AWL749 GRH742",
+"got": "AWL749 GRH742"
+},
+{
+"turn": 10,
+"talk": 2,
+"back": 2,
+"want": "XEP512 WNE166",
+"got": "XEP512 WNE166"
+},
+{
+"turn": 10,
+"talk": 3,
+"back": 7,
+"want": "CDY590 GBN208",
+"got": "CDY590 GBN208"
+},
+{
+"turn": 11,
+"talk": 0,
+"back": 11,
+"want": "XKN914 WTD306",
+"got": "XKN914 WTD306"
+},
+{
+"turn": 11,
+"talk": 1,
+"back": 6,
+"want": "AWL749 VZH923",
+"got": "AWL749 VZH923"
+},
+{
+"turn": 11,
+"talk": 2,
+"back": 6,
+"want": "XEP512 HLU359",
+"got": "HLU359 HLU359"
+},
+{
+"turn": 11,
+"talk": 3,
+"back": 7,
+"want": "CDY590 GBN208",
+"got": "CDY590 GBN208"
+},
+{
+"turn": 12,
+"talk": 0,
+"back": 4,
+"want": "XKN914 XPM324",
+"got": "XKN914 XPM324"
+},
+{
+"turn": 12,
+"talk": 1,
+"back": 8,
+"want": "AWL749 DME574",
+"got": "AWL749 DME574"
+},
+{
+"turn": 12,
+"talk": 2,
+"back": 7,
+"want": "XEP512 ERR898",
+"got": "XEP512 ERR898"
+},
+{
+"turn": 12,
+"talk": 3,
+"back": 5,
+"want": "CDY590 UVX324",
+"got": "CDY590 UVX324"
+}
+]

@@ -1,0 +1,67 @@
+basalt serve: prompt 35737 tokens = 0 reused + 35737 read in 3332 ms (10726.1 tok/s), net read in 3331 ms (10727.2 tok/s), 82 generated in 578 ms (141.9 tok/s), drafts accepted 50 of 102, 1 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 35818 tokens went to RAM (531 MiB) in 170 ms
+basalt serve: prompt 36031 tokens = 0 reused + 36031 read in 2108 ms (17093.9 tok/s), net read in 1937 ms (18601.6 tok/s), 85 generated in 447 ms (190.1 tok/s), drafts accepted 54 of 97, 1 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36115 tokens went to RAM (534 MiB) in 174 ms
+basalt serve: prompt 36091 tokens = 0 reused + 36091 read in 2035 ms (17735.3 tok/s), net read in 1861 ms (19394.9 tok/s), 84 generated in 364 ms (230.6 tok/s), drafts accepted 54 of 82, 1 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36174 tokens went to RAM (535 MiB) in 192 ms
+basalt serve: prompt 36049 tokens = 0 reused + 36049 read in 1997 ms (18047.8 tok/s), net read in 1805 ms (19971.2 tok/s), 81 generated in 354 ms (229.1 tok/s), drafts accepted 52 of 93, 1 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36129 tokens went to RAM (535 MiB) in 212 ms
+basalt serve: conversation cache: restored 35818 tokens (live) in 38.0 ms; parked=3 bytes=2106199544
+basalt serve: prompt 36056 tokens = 35818 reused + 238 read in 426 ms (558.7 tok/s), net read in 173 ms (1373.4 tok/s), 4 generated in 61 ms (65.4 tok/s), drafts accepted 3 of 10, 2 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36059 tokens went to RAM (607 MiB) in 40 ms
+basalt serve: conversation cache: restored 36115 tokens (live) in 32.1 ms; parked=3 bytes=2185695624
+basalt serve: prompt 36356 tokens = 36115 reused + 241 read in 255 ms (946.1 tok/s), net read in 180 ms (1336.0 tok/s), 4 generated in 55 ms (72.5 tok/s), drafts accepted 3 of 6, 2 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36359 tokens went to RAM (610 MiB) in 39 ms
+basalt serve: conversation cache: restored 36174 tokens (live) in 37.3 ms; parked=3 bytes=2265194804
+basalt serve: prompt 36399 tokens = 36174 reused + 225 read in 254 ms (886.1 tok/s), net read in 176 ms (1279.7 tok/s), 4 generated in 56 ms (71.7 tok/s), drafts accepted 3 of 7, 2 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36402 tokens went to RAM (611 MiB) in 40 ms
+basalt serve: conversation cache: restored 36129 tokens (live) in 38.1 ms; parked=3 bytes=2344694916
+basalt serve: prompt 36359 tokens = 36129 reused + 230 read in 247 ms (930.9 tok/s), net read in 167 ms (1377.8 tok/s), 5 generated in 52 ms (96.6 tok/s), drafts accepted 2 of 7, 2 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36363 tokens went to RAM (610 MiB) in 41 ms
+basalt serve: conversation cache: restored 36059 tokens (live) in 36.4 ms; parked=3 bytes=2357806992
+basalt serve: prompt 36291 tokens = 36059 reused + 232 read in 245 ms (947.1 tok/s), net read in 166 ms (1397.2 tok/s), 4 generated in 52 ms (77.2 tok/s), drafts accepted 4 of 12, 3 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36294 tokens went to RAM (670 MiB) in 38 ms
+basalt serve: conversation cache: restored 36359 tokens (live) in 36.3 ms; parked=3 bytes=2424194376
+basalt serve: prompt 36585 tokens = 36359 reused + 226 read in 237 ms (953.1 tok/s), net read in 161 ms (1404.9 tok/s), 5 generated in 50 ms (99.3 tok/s), drafts accepted 5 of 10, 3 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36589 tokens went to RAM (674 MiB) in 40 ms
+basalt serve: conversation cache: restored 36402 tokens (live) in 38.0 ms; parked=3 bytes=2490585908
+basalt serve: prompt 36640 tokens = 36402 reused + 238 read in 246 ms (968.0 tok/s), net read in 166 ms (1436.4 tok/s), 5 generated in 46 ms (108.2 tok/s), drafts accepted 5 of 8, 3 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36644 tokens went to RAM (674 MiB) in 40 ms
+basalt serve: conversation cache: restored 36363 tokens (live) in 40.0 ms; parked=3 bytes=2556978776
+basalt serve: prompt 36599 tokens = 36363 reused + 236 read in 239 ms (986.2 tok/s), net read in 157 ms (1501.3 tok/s), 4 generated in 47 ms (84.3 tok/s), drafts accepted 4 of 7, 3 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36602 tokens went to RAM (674 MiB) in 58 ms
+basalt serve: conversation cache: restored 36294 tokens (live) in 37.3 ms; parked=3 bytes=2556983700
+basalt serve: prompt 36545 tokens = 36294 reused + 251 read in 254 ms (989.9 tok/s), net read in 156 ms (1611.8 tok/s), 4 generated in 45 ms (88.0 tok/s), drafts accepted 4 of 7, 4 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36548 tokens went to RAM (739 MiB) in 49 ms
+basalt serve: conversation cache: restored 36589 tokens (live) in 37.8 ms; parked=3 bytes=2628614380
+basalt serve: prompt 36819 tokens = 36589 reused + 230 read in 251 ms (914.8 tok/s), net read in 163 ms (1412.0 tok/s), 4 generated in 50 ms (79.6 tok/s), drafts accepted 4 of 9, 4 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36822 tokens went to RAM (742 MiB) in 53 ms
+basalt serve: conversation cache: restored 36644 tokens (live) in 38.6 ms; parked=3 bytes=2700249952
+basalt serve: prompt 36882 tokens = 36644 reused + 238 read in 250 ms (951.9 tok/s), net read in 155 ms (1531.8 tok/s), 4 generated in 50 ms (79.6 tok/s), drafts accepted 4 of 9, 4 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36885 tokens went to RAM (743 MiB) in 46 ms
+basalt serve: conversation cache: restored 36602 tokens (live) in 39.6 ms; parked=3 bytes=2771887320
+basalt serve: prompt 36828 tokens = 36602 reused + 226 read in 237 ms (951.8 tok/s), net read in 150 ms (1505.5 tok/s), 4 generated in 48 ms (82.7 tok/s), drafts accepted 4 of 9, 4 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36831 tokens went to RAM (742 MiB) in 48 ms
+basalt serve: conversation cache: restored 36548 tokens (live) in 39.4 ms; parked=3 bytes=2777136636
+basalt serve: prompt 36781 tokens = 36548 reused + 233 read in 242 ms (962.8 tok/s), net read in 151 ms (1540.5 tok/s), 4 generated in 46 ms (86.2 tok/s), drafts accepted 4 of 9, 5 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 36784 tokens went to RAM (802 MiB) in 45 ms
+basalt serve: conversation cache: restored 36822 tokens (live) in 37.4 ms; parked=3 bytes=2843523816
+basalt serve: prompt 37051 tokens = 36822 reused + 229 read in 235 ms (974.1 tok/s), net read in 150 ms (1522.9 tok/s), 4 generated in 36 ms (110.5 tok/s), drafts accepted 4 of 6, 5 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 37054 tokens went to RAM (805 MiB) in 40 ms
+basalt serve: conversation cache: restored 36885 tokens (live) in 38.3 ms; parked=3 bytes=2909916668
+basalt serve: prompt 37124 tokens = 36885 reused + 239 read in 241 ms (993.7 tok/s), net read in 160 ms (1491.7 tok/s), 4 generated in 46 ms (86.3 tok/s), drafts accepted 4 of 8, 5 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 37127 tokens went to RAM (806 MiB) in 41 ms
+basalt serve: conversation cache: restored 36831 tokens (live) in 38.3 ms; parked=3 bytes=2976311912
+basalt serve: prompt 37071 tokens = 36831 reused + 240 read in 232 ms (1032.7 tok/s), net read in 151 ms (1592.1 tok/s), 4 generated in 41 ms (97.3 tok/s), drafts accepted 4 of 6, 5 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 37074 tokens went to RAM (805 MiB) in 41 ms
+basalt serve: conversation cache: restored 36784 tokens (live) in 37.9 ms; parked=3 bytes=2976319056
+basalt serve: prompt 37014 tokens = 36784 reused + 230 read in 228 ms (1009.8 tok/s), net read in 146 ms (1572.0 tok/s), 4 generated in 45 ms (89.6 tok/s), drafts accepted 4 of 8, 6 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 37017 tokens went to RAM (870 MiB) in 41 ms
+basalt serve: conversation cache: restored 37054 tokens (live) in 36.1 ms; parked=3 bytes=3047949452
+basalt serve: prompt 37288 tokens = 37054 reused + 234 read in 229 ms (1021.3 tok/s), net read in 148 ms (1579.0 tok/s), 4 generated in 44 ms (90.5 tok/s), drafts accepted 4 of 5, 6 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 37291 tokens went to RAM (874 MiB) in 40 ms
+basalt serve: conversation cache: restored 37127 tokens (live) in 39.6 ms; parked=3 bytes=3119586300
+basalt serve: prompt 37349 tokens = 37127 reused + 222 read in 236 ms (939.5 tok/s), net read in 154 ms (1445.2 tok/s), 4 generated in 46 ms (86.2 tok/s), drafts accepted 4 of 9, 6 checkpoints
+basalt serve: conversation cache: the outgoing conversation of 37352 tokens went to RAM (874 MiB) in 44 ms
+basalt serve: conversation cache: restored 37074 tokens (live) in 36.7 ms; parked=3 bytes=3191225944
+basalt serve: prompt 37288 tokens = 37074 reused + 214 read in 225 ms (950.3 tok/s), net read in 142 ms (1505.3 tok/s), 4 generated in 46 ms (86.1 tok/s), drafts accepted 4 of 9, 6 checkpoints

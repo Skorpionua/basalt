@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "alias": "qwen4",
+      "model": "/models/basalt-packs/Qwen4-35B-A3B-NVFP4.basalt",
+      "gpu": 0,
+      "kv": "int8",
+      "max-context": 524288,
+      "kv-resident": 32768,
+      "vision": "dynamic",
+      "max-running": 2
+    }
+  ],
+  "server": {
+    "port": 8080
+  },
+  "engine": {
+    "conversation-cache-mib": 20480,
+    "conversation-cache-slots": 8
+  }
+}

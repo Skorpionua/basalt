@@ -1,0 +1,99 @@
+--- a/include/basalt/core/conversation_pool.hpp
++++ b/include/basalt/core/conversation_pool.hpp
+@@ -7,6 +7,7 @@
+ #include <atomic>
+ #include <cstddef>
+ #include <cstdint>
++#include <cstdio>
+ #include <iterator>
+ #include <memory>
+ #include <new>
+@@ -134,7 +135,7 @@
+     void resize(size_t n, uint8_t value) { if (n != size()) own(n).resize(n, value); }
+     void assign(size_t n, uint8_t value) { fresh().assign(n, value); }
+     template <class It, class = typename std::iterator_traits<It>::iterator_category>
+-    void assign(It first, It last) { Block b(first, last); fresh().swap(b); }
++    void assign(It first, It last) { fresh(); block_->assign(first, last); }
+ 
+     /// How many hold this block, and which block it is (null: no bytes).
+     long holders() const noexcept { return block_.use_count(); }
+@@ -145,7 +146,34 @@
+     }
+ 
+ private:
+-    using Block = std::vector<uint8_t, allocator_type>;
++    // TEST BUILD ONLY: a block's sum is taken when it is first shared; it must be the same at every later use.
++    struct Block : std::vector<uint8_t, allocator_type> {
++        using Base = std::vector<uint8_t, allocator_type>;
++        using Base::Base;
++        std::atomic<uint64_t> kept{0};
++        uint64_t sum() const {
++            uint64_t h = 1469598103934665603ULL;
++            const uint8_t* p = Base::data();
++            size_t n = Base::size(), i = 0;
++            for (; i + 8 <= n; i += 8) { uint64_t w; __builtin_memcpy(&w, p + i, 8); h = (h ^ w) * 1099511628211ULL; h ^= h >> 29; }
++            for (; i < n; ++i) h = (h ^ p[i]) * 1099511628211ULL;
++            return h | 1;
++        }
++        void check(const char* where) const {
++            const uint64_t want = kept.load();
++            if (!want || Base::size() < (1u << 20)) return;
++            const bool ok = sum() == want;
++            std::fprintf(stderr, "VERIFY %s bytes=%zu %s\n", where, Base::size(), ok ? "same" : "DIFFERENT");
++        }
++        ~Block() { check("end"); }
++    };
++public:
++    CheckpointBytes(const CheckpointBytes& o) : block_(o.block_) { if (block_ && !block_->kept.load()) block_->kept = block_->sum(); }
++    CheckpointBytes& operator=(const CheckpointBytes& o) { if (this != &o) { CheckpointBytes t(o); block_.swap(t.block_); } return *this; }
++    CheckpointBytes(CheckpointBytes&&) noexcept = default;
++    CheckpointBytes& operator=(CheckpointBytes&&) noexcept = default;
++    void check(const char* where) const { if (block_) block_->check(where); }
++private:
+     bool sole() const noexcept {
+         if (!block_ || block_.use_count() != 1) return false;
+         std::atomic_thread_fence(std::memory_order_acquire);   // another thread may have just let go
+@@ -153,11 +181,12 @@
+     }
+     Block& fresh() {
+         if (!sole()) block_ = std::make_shared<Block>();
++        block_->kept = 0;
+         return *block_;
+     }
+     /// This holder's own block, with the first `n` bytes of a shared one.
+     Block& own(size_t n) {
+-        if (sole()) return *block_;
++        if (sole()) { block_->kept = 0; return *block_; }
+         auto b = std::make_shared<Block>();
+         if (block_) {
+             b->reserve(n);
+--- a/src/program/serve/session_pool.cpp
++++ b/src/program/serve/session_pool.cpp
+@@ -8,6 +8,7 @@
+ 
+ /// A checkpoint's or a parked conversation's running state back into the session.
+ basalt::model::Result SessionRuntime::restore_running_from(const basalt::core::CheckpointBytes& from, int64_t pos) {
++    from.check("mount");
+     basalt::core::RunningState rs;
+     if (const basalt::model::Result r = session().running_restore_begin(pos); !r.ok()) return r;
+     if (const basalt::model::Result r = session().running_state(pos, false, rs); !r.ok()) return r;
+--- a/src/program/serve/session_write.cpp
++++ b/src/program/serve/session_write.cpp
+@@ -6,6 +6,7 @@
+ #include "session_runtime.hpp"
+ 
+ #include <cstdint>
++#include <cstdlib>
+ #include <vector>
+ 
+ namespace basalt::program::serve {
+@@ -69,7 +70,9 @@
+         const size_t reused = warm_before - pool->bytes();
+         basalt::log::info("basalt serve", "park KV: reused %zu KiB warm allocations", reused >> 10);
+     }
++    for (const auto& c : cks) c.state_a.check("park");
+     image.checkpoints = cks;
++    if (std::getenv("VERIFY_FLIP") && !cks.empty()) const_cast<uint8_t*>(cks.back().state_a.data())[7] ^= 1;
+     image.adapter = adapter;
+     return true;
+ }
