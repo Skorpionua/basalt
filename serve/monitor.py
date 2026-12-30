@@ -226,10 +226,11 @@ class Monitor:
             view = _clip_for_dump(req, [CHARS + 1], set())
         except ValueError:
             text, cut = _truncate(repr(req))
-        fmt = req.get("response_format")
+        fmt, priority = req.get("response_format"), req.get("priority")
         record = {"id": uuid.uuid4().hex[:12], "path": path, "model": req.get("model") or self.svc.model,
                   "started_at": time.time(), "finished_at": None, "state": "queued",
                   "stream": bool(req.get("stream")),
+                  "priority": priority if type(priority) is int else 0,       # not checked yet when the record begins
                   "response_format": fmt.get("type") if isinstance(fmt, dict) else None,
                   "input": text, "input_truncated": cut, "_view": view,
                   "output": "", "output_truncated": False,
