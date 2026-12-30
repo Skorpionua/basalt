@@ -1,0 +1,41 @@
+--- a/src/models/qwen4exp/serve/session_cells.cpp
++++ b/src/models/qwen4exp/serve/session_cells.cpp
+@@ -1,3 +1,6 @@
++#include <cstdio>
++#include <cstdlib>
++#include <cstring>
+ #include "basalt/core/diag.hpp"
+ #include "basalt/log.hpp"
+ #include "basalt/models/qwen4exp/decode/series.hpp"
+@@ -143,7 +146,31 @@
+ Result Session::save_reusing_cells(std::vector<basalt::core::ConversationKv>& kv, int64_t positions,
+                                      basalt::core::ConversationKvReuse& reuse, size_t* reused_bytes) {
+     std::string err;
++    const long long unchanged = (long long) reuse.unchanged_tokens;
+     if (!e_.slot_save_cells(b_, kv, positions, err, nullptr, &reuse, reused_bytes)) return {Status::Error, err};
++    {   // TEST BUILD ONLY: the same cells copied afresh must be the same bytes
++        std::vector<basalt::core::ConversationKv> fresh;
++        if (!e_.slot_save_cells(b_, fresh, positions, err, nullptr)) return {Status::Error, err};
++        if (std::getenv("VERIFY_FLIP") && !kv.empty() && !kv[0].k.empty())
++            (void) kv[0].k.visit(0, 1, [](uint8_t* p, size_t, size_t) { *p ^= 1; return true; });
++        size_t compared = 0, bad = 0, bad_draft = 0;
++        long long first = -1; int where = -1; char part = '-';
++        const auto cmp = [&](const basalt::core::ConversationBuffer& x, const basalt::core::ConversationBuffer& y, size_t layer, char name) {
++            std::vector<uint8_t> a(x.size()), b(y.size());
++            (void) x.visit(0, x.size(), [&](const uint8_t* p, size_t n, size_t at) { std::memcpy(a.data() + at, p, n); return true; });
++            (void) y.visit(0, y.size(), [&](const uint8_t* p, size_t n, size_t at) { std::memcpy(b.data() + at, p, n); return true; });
++            compared += a.size();
++            size_t d = a.size() == b.size() ? 0 : 1;
++            for (size_t i = 0; i < a.size() && i < b.size(); ++i) if (a[i] != b[i]) { if (first < 0) { first = (long long) i; where = (int) layer; part = name; } ++d; }
++            (layer + 1 == kv.size() && e_.draft_cells() ? bad_draft : bad) += d;
++        };
++        for (size_t l = 0; l < kv.size() && l < fresh.size(); ++l) {
++            cmp(kv[l].k, fresh[l].k, l, 'k'); cmp(kv[l].v, fresh[l].v, l, 'v'); cmp(kv[l].k_scale, fresh[l].k_scale, l, 's');
++            cmp(kv[l].v_scale, fresh[l].v_scale, l, 't'); cmp(kv[l].pooled, fresh[l].pooled, l, 'p');
++        }
++        std::fprintf(stderr, "VERIFY layers=%zu/%zu positions=%lld unchanged=%lld reused=%zu compared=%zu bad=%zu bad_draft=%zu first=%lld layer=%d part=%c\n",
++                     kv.size(), fresh.size(), (long long) positions, unchanged, reused_bytes ? *reused_bytes : 0, compared, bad, bad_draft, first, where, part);
++    }
+     return {};
+ }
+ 

@@ -1,0 +1,338 @@
+[
+{
+"turn": 1,
+"talk": 0,
+"back": 1,
+"want": "SVS562 YNL449",
+"got": "SVS562 YNL449"
+},
+{
+"turn": 1,
+"talk": 1,
+"back": 1,
+"want": "ZXW704 CNE393",
+"got": "ZXW704 CNE393"
+},
+{
+"turn": 1,
+"talk": 2,
+"back": 1,
+"want": "DHB880 CPP731",
+"got": "DHB880 CPP731"
+},
+{
+"turn": 1,
+"talk": 3,
+"back": 1,
+"want": "FLS105 ACF580",
+"got": "FLS105 ACF580"
+},
+{
+"turn": 2,
+"talk": 0,
+"back": 2,
+"want": "SVS562 WAF575",
+"got": "SVS562 WAF575"
+},
+{
+"turn": 2,
+"talk": 1,
+"back": 1,
+"want": "ZXW704 CNE393",
+"got": "ZXW704 CNE393"
+},
+{
+"turn": 2,
+"talk": 2,
+"back": 2,
+"want": "DHB880 HDX217",
+"got": "DHB880 HDX217"
+},
+{
+"turn": 2,
+"talk": 3,
+"back": 2,
+"want": "FLS105 MHV937",
+"got": "FLS105 MHV937"
+},
+{
+"turn": 3,
+"talk": 0,
+"back": 1,
+"want": "SVS562 YNL449",
+"got": "SVS562 YNL449"
+},
+{
+"turn": 3,
+"talk": 1,
+"back": 1,
+"want": "ZXW704 CNE393",
+"got": "ZXW704 CNE393"
+},
+{
+"turn": 3,
+"talk": 2,
+"back": 2,
+"want": "DHB880 HDX217",
+"got": "DHB880 HDX217"
+},
+{
+"turn": 3,
+"talk": 3,
+"back": 1,
+"want": "FLS105 ACF580",
+"got": "FLS105 ACF580"
+},
+{
+"turn": 4,
+"talk": 0,
+"back": 4,
+"want": "SVS562 HRE531",
+"got": "SVS562 HRE531"
+},
+{
+"turn": 4,
+"talk": 1,
+"back": 3,
+"want": "ZXW704 HKE588",
+"got": "HKE588 EZZ613"
+},
+{
+"turn": 4,
+"talk": 2,
+"back": 2,
+"want": "DHB880 HDX217",
+"got": "DHB880 HDX217"
+},
+{
+"turn": 4,
+"talk": 3,
+"back": 3,
+"want": "FLS105 KDY716",
+"got": "FLS105 KDY716"
+},
+{
+"turn": 5,
+"talk": 0,
+"back": 5,
+"want": "SVS562 RFD819",
+"got": "SVS562 RFD819"
+},
+{
+"turn": 5,
+"talk": 1,
+"back": 3,
+"want": "ZXW704 HKE588",
+"got": "ZXW704 HKE588"
+},
+{
+"turn": 5,
+"talk": 2,
+"back": 5,
+"want": "DHB880 NEG180",
+"got": "DHB880 NEG180"
+},
+{
+"turn": 5,
+"talk": 3,
+"back": 1,
+"want": "FLS105 ACF580",
+"got": "FLS105 ACF580"
+},
+{
+"turn": 6,
+"talk": 0,
+"back": 3,
+"want": "SVS562 TMM808",
+"got": "SVS562 TMM808"
+},
+{
+"turn": 6,
+"talk": 1,
+"back": 1,
+"want": "ZXW704 CNE393",
+"got": "ZXW704 CNE393"
+},
+{
+"turn": 6,
+"talk": 2,
+"back": 1,
+"want": "DHB880 CPP731",
+"got": "DHB880 CPP731"
+},
+{
+"turn": 6,
+"talk": 3,
+"back": 5,
+"want": "FLS105 FVX412",
+"got": "FLS105 FVX412"
+},
+{
+"turn": 7,
+"talk": 0,
+"back": 1,
+"want": "SVS562 YNL449",
+"got": "SVS562 YNL449"
+},
+{
+"turn": 7,
+"talk": 1,
+"back": 1,
+"want": "ZXW704 CNE393",
+"got": "ZXW704 CNE393"
+},
+{
+"turn": 7,
+"talk": 2,
+"back": 5,
+"want": "DHB880 NEG180",
+"got": "DHB880 NEG180"
+},
+{
+"turn": 7,
+"talk": 3,
+"back": 2,
+"want": "FLS105 MHV937",
+"got": "FLS105 MHV937"
+},
+{
+"turn": 8,
+"talk": 0,
+"back": 7,
+"want": "SVS562 KTT215",
+"got": "SVS562 KTT215"
+},
+{
+"turn": 8,
+"talk": 1,
+"back": 6,
+"want": "ZXW704 HVM159",
+"got": "ZXW704 HVM159"
+},
+{
+"turn": 8,
+"talk": 2,
+"back": 1,
+"want": "DHB880 CPP731",
+"got": "DHB880 CPP731"
+},
+{
+"turn": 8,
+"talk": 3,
+"back": 6,
+"want": "FLS105 MGM100",
+"got": "FLS105 MGM100"
+},
+{
+"turn": 9,
+"talk": 0,
+"back": 4,
+"want": "SVS562 HRE531",
+"got": "SVS562 HRE531"
+},
+{
+"turn": 9,
+"talk": 1,
+"back": 9,
+"want": "ZXW704 ULY719",
+"got": "ZXW704 ULY719"
+},
+{
+"turn": 9,
+"talk": 2,
+"back": 7,
+"want": "DHB880 GFS933",
+"got": "DHB880 GFS933"
+},
+{
+"turn": 9,
+"talk": 3,
+"back": 1,
+"want": "FLS105 ACF580",
+"got": "FLS105 ACF580"
+},
+{
+"turn": 10,
+"talk": 0,
+"back": 4,
+"want": "SVS562 HRE531",
+"got": "SVS562 HRE531"
+},
+{
+"turn": 10,
+"talk": 1,
+"back": 4,
+"want": "ZXW704 EZZ613",
+"got": "ZXW704 EZZ613"
+},
+{
+"turn": 10,
+"talk": 2,
+"back": 10,
+"want": "DHB880 RXL401",
+"got": "DHB880 RXL401"
+},
+{
+"turn": 10,
+"talk": 3,
+"back": 5,
+"want": "FLS105 FVX412",
+"got": "FLS105 FVX412"
+},
+{
+"turn": 11,
+"talk": 0,
+"back": 11,
+"want": "SVS562 VVM523",
+"got": "SVS562 VVM523"
+},
+{
+"turn": 11,
+"talk": 1,
+"back": 2,
+"want": "ZXW704 DXP762",
+"got": "ZXW704 DXP762"
+},
+{
+"turn": 11,
+"talk": 2,
+"back": 6,
+"want": "DHB880 RBV507",
+"got": "DHB880 RBV507"
+},
+{
+"turn": 11,
+"talk": 3,
+"back": 6,
+"want": "FLS105 MGM100",
+"got": "FLS105 MGM100"
+},
+{
+"turn": 12,
+"talk": 0,
+"back": 7,
+"want": "SVS562 KTT215",
+"got": "SVS562 KTT215"
+},
+{
+"turn": 12,
+"talk": 1,
+"back": 3,
+"want": "ZXW704 HKE588",
+"got": "ZXW704 HKE588"
+},
+{
+"turn": 12,
+"talk": 2,
+"back": 3,
+"want": "DHB880 XNM929",
+"got": "DHB880 XNM929"
+},
+{
+"turn": 12,
+"talk": 3,
+"back": 11,
+"want": "FLS105 YES951",
+"got": "FLS105 YES951"
+}
+]
